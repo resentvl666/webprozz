@@ -1,0 +1,1 @@
+- [x] Add animated underline effect to navbar links on hover and active state in style.css
